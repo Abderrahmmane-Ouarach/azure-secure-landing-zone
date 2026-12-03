@@ -43,5 +43,6 @@ resource "azurerm_storage_account" "lz" {
     azurerm_resource_group_policy_assignment.secure_transfer,
     azurerm_resource_group_policy_assignment.allowed_locations,
     azurerm_resource_group_policy_assignment.require_tag,
+    
   ]
 }
