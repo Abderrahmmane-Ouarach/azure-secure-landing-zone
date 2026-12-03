@@ -19,5 +19,6 @@ resource "azurerm_role_assignment" "github_reader" {
   scope                = azurerm_resource_group.lz.id
   role_definition_name = "Reader"
   principal_id         = azurerm_user_assigned_identity.github.principal_id
+  
 }
 
