@@ -11,7 +11,7 @@ resource "azurerm_federated_identity_credential" "github_main" {
   parent_id           = azurerm_user_assigned_identity.github.id
   audience            = ["api://AzureADTokenExchange"]
   issuer              = "https://token.actions.githubusercontent.com"
-  subject             = "repo:Abderrahmmane-Ouarach/azure-secure-landing-zone:ref:refs/heads/main"
+  subject             = "repo:Abderrahmmane-Ouarach@219882265/azure-secure-landing-zone@1476728372:ref:refs/heads/main"
 }
 
 # read seule sur le resource group - moindre privilege pour CI
