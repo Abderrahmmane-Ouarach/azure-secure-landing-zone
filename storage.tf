@@ -21,7 +21,7 @@ resource "azurerm_storage_account" "lz" {
   shared_access_key_enabled       = true
   allow_nested_items_to_be_public = false
   https_traffic_only_enabled      = true
-  min_tls_version                 = "TLS1_2"
+  min_tls_version                 = "TLS1_0"
 
   tags = {
     environment = "dev"
